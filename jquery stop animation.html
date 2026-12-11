@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+    <head>
+        <title>
+            jquery stop animation
+        </title>
+        <script src="jquery-4.0.0.js"></script>
+    </head>
+    <body>
+        <div style="font-size: 10px; border: 5px solid blue; width:400px; height: 150px;">
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Et quas perspiciatis veritatis eaque amet dignissimos repellendus sapiente? Ea sunt quo ad. Numquam cumque repellat dignissimos, accusantium aperiam eos itaque tenetur!
+        </div>
+        <button id="run">
+            Run!
+        </button>
+        <button id="stop">
+            Stop!
+         </button>
+         <script>
+            $(document).ready(function(){
+                $("#run").click(function(){
+                    $("div").slideToggle(3000,function(){alert("element slides!")});
+                    
+                })
+                $("#stop").click(function(){
+                    $("div").stop();
+                })
+            })
+         </script>
+
+    </body>
+</html>
